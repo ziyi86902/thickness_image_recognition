@@ -1,0 +1,11 @@
+1. 啟動虛擬環境
+conda activate apron_image_process
+
+2. 進到指定路徑
+cd D:\ai_team\APRON_image_process
+
+3. python main.py
+
+三色燈
+
+1. threecolor_light_alarm.bat
